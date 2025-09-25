@@ -1,0 +1,5 @@
+{
+  "name": "What If Scenario Visualizer",
+  "description": "An interactive web application that takes a user's 'what if' scenario and generates a captivating whiteboard animation to visualize the potential consequences and chain of events.",
+  "requestFramePermissions": []
+}
